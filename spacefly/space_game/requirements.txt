@@ -1,0 +1,18 @@
+# Core dependencies
+pygame==2.5.2
+PyOpenGL==3.1.7
+PyOpenGL-accelerate==3.1.7
+numpy==1.26.3
+
+# Math & Physics
+scipy==1.11.4
+
+# Noise generation (for terrain)
+noise==1.2.2
+
+# UI (optional, can be replaced with pygame UI)
+imgui[pygame]==2.0.0
+
+# Development
+pytest==7.4.3
+black==23.12.1
