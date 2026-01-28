@@ -46,6 +46,8 @@ python main.py
 - **Tab**: Toggle 3D starmap
 - **F1**: Toggle cheat menu
 - **Esc**: Pause menu
+- **+/-**: Adjust time flow speed (0.1x to 2.0x)
+- **\**: Reset time flow to normal speed
 
 ## Game Modes
 
@@ -73,6 +75,18 @@ python main.py
 - Used for black holes and neutron stars
 - Gravitational time dilation
 - Event horizon at r = 2GM/c²
+
+### Time Flow Control (NEW v2.0)
+- **Dynamic time scaling**: Adjust game speed from 0.1x to 2.0x
+- **Controls**: +/- keys to adjust, \ to reset
+- **Physics aware**: All calculations scale with time
+- **Use cases**: Debugging, slow-motion practice, accelerated testing
+
+### Recent Fixes (v2.0)
+✅ Camera now follows player center dynamically  
+✅ Physics stability improved (reduced Schwarzschild force limits)  
+✅ Rendering distance increased (far plane: 50k units)  
+✅ Time flow control system implemented
 
 ### Difficulty Settings
 Adjustable death speed threshold:
